@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VIP PASS FOR GERRY</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #ff1493 0%, #da70d6 25%, #8a2be2 50%, #4169e1 75%, #1e90ff 100%);
+            font-family: 'Arial', sans-serif;
+            overflow: hidden;
+        }
+
+        .vip-container {
+            text-align: center;
+            animation: pulse 3s ease-in-out infinite;
+        }
+
+        .vip-text {
+            font-size: 6rem;
+            font-weight: 900;
+            color: #ffffff;
+            text-shadow: 
+                0 10px 20px rgba(0, 0, 0, 0.5),
+                0 0 30px rgba(255, 20, 147, 0.8),
+                0 0 60px rgba(138, 43, 226, 0.6);
+            letter-spacing: 0.05em;
+            line-height: 1.2;
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.05);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .vip-text {
+                font-size: 3rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .vip-text {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="vip-container">
+        <div class="vip-text">VIP PASS FOR GERRY</div>
+    </div>
+</body>
+</html>
